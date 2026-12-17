@@ -1,0 +1,577 @@
+{
+  "date": "2026-12-17",
+  "demo": false,
+  "items": [
+    {
+      "keyword": "Jabil 실적 발표",
+      "topic": "Jabil 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "JBL",
+      "score": 59.0,
+      "related_keywords": [],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmRMT2JLa3phZzFORl9DOG1nLXBaMzQzd3p0MnQ1VWN6Z0h1YVZ6U0FvREl1eVh4ZnhCU0VUTXRySFNIaVNIXy1ZYmpzbHV4cURvYldhcGJPb29oM2QtY01Jd3Vsanc1Qm5uSlE0eXIxOEE5T0dtSzctT3YweXRzRXBoemxacTNMLUo2UDJrRGNUTFdxcDU0SDdqeTFZLUdiMUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GdkRPR0I5cE8zZXY0Z0hEOFQtRm5QQ0UwYmYwRXNpa29nM2Fxa3F1YW81NGxHbm50ZUNHZFNRVzdOYWtRV1hVWE9RdGg3UGc?oc=5",
+        "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LZVRoRVgtMExHVzVXZUI5NXNzUHpOaHVHU3B0cU9ndk1vU3Fva3RMdi1NckVCRDJNRkN0ZkZ0VHl2R3JYUzBtVk1RcmdxVkJFSG5HdEJfcW4zT1pYaVFnMnhFelZuQ2RvSnk5SEVNcDhNWl9YRFE?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "마이크로스트래티지 실적 발표",
+      "topic": "마이크로스트래티지 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "MSTR",
+      "score": 52.9,
+      "related_keywords": [
+        "마이크로스트래티지 주가",
+        "마이크로스트래티지 2000년도",
+        "마이크로스트래티지 2배",
+        "마이크로스트래티지 평단",
+        "마이크로스트래티지 숏",
+        "마이크로스트래티지 인버스",
+        "마이크로스트래티지 코인보유량",
+        "마이크로스트래티지 2000년 가격"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR2o2RXJCcTJrajd3RlFsZGhyTF9tTjBfQnNkYlFZRjdyOUZUb3E2T19abUtyeHUwWE80aGQyVHVremRfZ3BONG9hZE9yQ2NaVVNYVzU1enJSTEx6SnhMRjlxN2ZQbHFYaHl5SnEtLWlGc2gxcE9VdnRhS2NvY256LUY4c2t1ZW1LWDVPN0JIVVF0SDRVMk4tUkJPRW85Z2hF?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTVtZU0wQ0RhVlc4WWEwNFdQOVpCMEgzNngtcktoeVdOOXBTaUR1LWtLNTNjdWVMekY0QXRnOXVqSmdKcVAxS0llVXp1QVJGLVlzaGZFQ3VrRlJubDZBdEk2SXM0TUpyUkQyVkt3MzBHSGtTekR0QmVMbjZxVk5Bb3hvMW9CdTBGSWRvaU1CU1htdGJOWUdJTlR1WXByVTho?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXIwLWx5ZVhkaGFSUUdJeG1aSlpBNzItNTV2dWZXcmV1V2liMmdtMkRoOWJEclM4NWhKakNGVVVnNnd0QlZiX1FuRHp0bmFGRU43M3BIbXdSLVpObHpYZ2Mzb2M5TXdwTUltbW5qTXlqaGVXSE1XeEVBaEowb0dRTjlKS18tNTF0RE4zYTJGX2I2REp3S21aUGNB?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWk2YzBoT2tTMkpsaGJjY0NkQnRJRmJCN3hTQXRqcWF5eEEtT3hBZHg5V2pONzhVa3pDQnl1bEZPb2QyTlByWlJUcDRHM0JzZTNlcW5VZzNYc0xxUUM1aGN5MXJZRVNGb3RrRVlXekdfSHB4aTU1enRFNkdsRzhLLUZRVGY0T1dNaGRjWnEtQnVWRGxqYjMyVkJ3?oc=5",
+        "https://247wallst.com/investing/cryptocurrency/2026/12/16/michael-saylor-calls-bitcoin-a-bargain-is-btc-a-buy-right-now/"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Fervo Energy 주가 급등 이유",
+      "topic": "Fervo Energy 주가가 급등한 배경: Fervo Energy에 닥친 규제·정책 이슈, 사업과 주가에 미치는 영향",
+      "post_type": "정책·규제 변경형",
+      "category": "미국주식",
+      "ticker": "FRVO",
+      "score": 51.5,
+      "related_keywords": [
+        "fervo energy"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZldpY25VaWo4TmlOWWxPMHFXVk9fSnlLM3dzS2VUZVhJcHFZYlJpYlg1d3JEaEZfLXFtVEZrUUd6cm9qdmNJbXNIRTdCQW1jc3ZBa3B5QmlCVVNrZ2Z3d2tmaEE5WVRleXFIcm5kNWxlaUFHUmFwdTdxNmlnWlEtalJtZk00TVg5cFpJSmFGTFowcld6bUQ4dERyNWd5NHdKcEVTeThCMW5XTGQxZkE?oc=5",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2laSlc3Y1ZQLW1FdUFEbnVELS02YzVLQzhITlo1VTAyXzdUT29lZ2pUWmNJQkVNcTJwTk9kdk5hc3hYLUdwUDhtZ2ZYM0JpUXhRejR3d3JHOEVGclhuV1U5eXVqYnJNMTFCLUxMSVhGTmt0Rm9qS3R6LU0zd1pRMGhTMTQxOU0?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTWtUeER1SEpvdHRBYmRkUDlHM1RLODh3VFhhVVVfMzFFWGpyam5SOVFFTW1DWnpMYUk5eWpIbDNEbTZESnJKZWFTRUtGdjlaV1dQTUZ5VGJXaGs1a1VQSVo3MVR5MW4ySWRWV0JuQjh0M1JJc3ItWDRDcEVxRVh5Mm9SZFU0V1ZBX1lwY01GUWhuSGk0RmlYcGZhTkdfSHN6ajVIX2Y5dHF5UDFtanZZYTJDUzhJLXFCMnk4aTNNYXlXbUJsd3d4Sy05XzR2RFYxYV9rWWJBbVFJUHI5LUVaZVBZdTVTRGNMRU9tUmY4MjA3R05pSXBOR1c4bmtSVkhwYm5iNm5TLUJtd3E4S0R1NGVxc19iR0t2N0xkNUxBT2lHNGdKMHVzQlVVNVFHR1FIQTFqVGZRME11SGlwandQVGJ3?oc=5",
+        "https://finance.yahoo.com/energy/articles/3-us-geothermal-stocks-retail-220954907.html",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56S3FGSHZwWTRGNm9RTDdNYURxTklSVm81V2tlUzVBYm1iU3RtVUJUZGhWRTA1Tk5vNjFwMm9NQndOM2o5Snl3c0c1T3JBV0Ey?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Endeavour Silver 주가 급등 이유",
+      "topic": "Endeavour Silver 주가가 급등한 배경: Endeavour Silver에 닥친 규제·정책 이슈, 사업과 주가에 미치는 영향",
+      "post_type": "정책·규제 변경형",
+      "category": "미국주식",
+      "ticker": "EXK",
+      "score": 47.0,
+      "related_keywords": [],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaFV2TVpMcUhDWVkza3FlaUpVdEJnWWxUQWVuVW9vZGN1emdfa3hRZDdXbFkzdEg4bENIaWZxT2lPOC1qM280alVodXZvdExsbUlvMjZ6S201eVV1ZGhramxrWjJHb0hzbXBOQTdNdUxKcm80Y2ZUZTNockNmdEZfVkYtT2p1UXg5UWNjclJDeUhmS0NTNkhIMHNkTmV1TVZaNVVURUd4SzF1LXVPWlhTLWNLV1ZpcHNQMXVrMHdBODJLdw?oc=5",
+        "https://www.marketbeat.com/instant-alerts/event-endeavour-silver-agrees-to-26-billion-first-majestic-deal-at-32-premium-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU1lqWUZoX1ZmVEI2bU5IcVdKNm9hc3Y1OFNOcnJiODhobDNjR1psM1g2WTYyVWNYeHBvSDFiYlB1RTJDeFVHclFDc05vYldWWXJBQUNzMHJGdGhwZHJxZEdvVFNJanRJbG5xWTd1WFNjMXdxd2FNV0J3RmpVX3lCUkx1RWlveFZKVVpmbmFneTY3akRvNEVDd3VhRDlSaUV6SEZRZ0lid1hJOEFoVzR2alVwb0xKbVZvSHdXYmZ0TjZqZjREeVo3UHh6QkdtOUJa?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlNkUkVIMm1aWGdMVmZpQlQweGtlTXF5bk84X3MwZktnQk9qaFh4d2FfcFRKMVRja3NFYmQtY3FKazRSMHU4aXpRVWlsREhpOFkwWEZMQWpSWk1TVS1lSVNfZ3dMLV95WHhyR0xkalVNb2VWYkhvYWxSMXlVNm42bV85OURQbmJMSG9PNjdNbGx5enZTYkFOWE9ubGtqa00?oc=5",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlNtb1J3ZU1QS1Y1WGc2cUdYbVlJSm4tS29idXB1WHIxYjNWZlZrZ1A3aXduQmdWV2VQdkd0a0NlMnhkNkhBdXpHNW00SUZBMW4tbGNoMDB2SnFjdlhheS1CWWowX2ZUVUU2MXhocG1pTkMtQ0ttSTc3RGtlOXVBNVhaWVZSZnpTWlZ3bG9EalUxdVc3T3U2VVdLcVVhdEtTYjB4dzNpQQ?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "First Majestic Silver 주가 하락 이유",
+      "topic": "First Majestic Silver 주가가 급락한 배경: First Majestic Silver에 닥친 규제·정책 이슈, 사업과 주가에 미치는 영향",
+      "post_type": "정책·규제 변경형",
+      "category": "미국주식",
+      "ticker": "AG",
+      "score": 46.6,
+      "related_keywords": [],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaFV2TVpMcUhDWVkza3FlaUpVdEJnWWxUQWVuVW9vZGN1emdfa3hRZDdXbFkzdEg4bENIaWZxT2lPOC1qM280alVodXZvdExsbUlvMjZ6S201eVV1ZGhramxrWjJHb0hzbXBOQTdNdUxKcm80Y2ZUZTNockNmdEZfVkYtT2p1UXg5UWNjclJDeUhmS0NTNkhIMHNkTmV1TVZaNVVURUd4SzF1LXVPWlhTLWNLV1ZpcHNQMXVrMHdBODJLdw?oc=5",
+        "https://www.marketbeat.com/instant-alerts/event-endeavour-silver-agrees-to-26-billion-first-majestic-deal-at-32-premium-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU1lqWUZoX1ZmVEI2bU5IcVdKNm9hc3Y1OFNOcnJiODhobDNjR1psM1g2WTYyVWNYeHBvSDFiYlB1RTJDeFVHclFDc05vYldWWXJBQUNzMHJGdGhwZHJxZEdvVFNJanRJbG5xWTd1WFNjMXdxd2FNV0J3RmpVX3lCUkx1RWlveFZKVVpmbmFneTY3akRvNEVDd3VhRDlSaUV6SEZRZ0lid1hJOEFoVzR2alVwb0xKbVZvSHdXYmZ0TjZqZjREeVo3UHh6QkdtOUJa?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTFONHVsZi03RUx5andhVUkxUzZ1VmhJM0VTeWhUaXlLWE1UNndjUUpLUGdzUi1zc29wUnA1dGdLb09LVkJTSW5ubUxBMndIaFpqOW1BSmJ3TzJ1SlV6RExaclhpQ0JabW1CVEtfUGlJRGR6LWRlaDZWajBzTmJVc1JBTWVFUnZpcUlCZGJLS29BR2hXVVZNcWNvNXNwa0t6Q1UwcElqTFhTWTd0QUY2ZVlR?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlNkUkVIMm1aWGdMVmZpQlQweGtlTXF5bk84X3MwZktnQk9qaFh4d2FfcFRKMVRja3NFYmQtY3FKazRSMHU4aXpRVWlsREhpOFkwWEZMQWpSWk1TVS1lSVNfZ3dMLV95WHhyR0xkalVNb2VWYkhvYWxSMXlVNm42bV85OURQbmJMSG9PNjdNbGx5enZTYkFOWE9ubGtqa00?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "CoreWeave 실적 발표",
+      "topic": "CoreWeave 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "CRWV",
+      "score": 45.8,
+      "related_keywords": [
+        "coreweave 주가",
+        "coreweave 뜻",
+        "coreweave 회사"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdnZ6WGE3MXQxTEx0d0RlXzBuWGZKVFFJNnd4dFF2OGZvVF82WTNfU1l6U3lYRVNURDFYSHo3RDhva3l5azl1M0FhVjdoWFBlT3FHX0tqQ2RFVlE1UkdOT2dZLUFDUTBPa001STNULUV0WWNaT3pISGloWUdtNVJvV0J4QWo2dy1URHJZNHhVU01PMGxyRFhfNlhvOGtpcUdKa202Nmk2VEFhNF9RanJuYUxWMFBFalc4NTR5QldkU0pzRkRoRkY2RHFRMTVUenp3TDVfNGlCcTkzSUdwbEU2ZUdXSnhFQkZLU2Q5QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXFqNXZ3T1ZOR3VoUjNHcGhWOWppTWxIakU5REJJWE5VNTFBaFRtc2dYR2FKTmhUenRaWmtvMDFyU3FyVm9tVkpGamFvYjdEa1pzcVAwS0xkcXpFM3ZCanpGTlNpaXM2OXhQWk1YTDEzMEhMMTZKb3hia2FlUHM2QktuT3pIbHVZXzh6eA?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPS0pNRWpLeDBUVWpleFdTYWhPeTUwcXU3TGVDUmZ1QThvOXJ3aUtXbGNZaVhMSDdpdnV3NUNUWk53S2pNbmg0dzlRSkVkWVhNSmFMQVg5RVVUalROUmM0c1V6cUVFb3BETmRXc0dhX0pFcGZBdE04aTR2eHNiVm1DUXBsNDAyMmNRWlRfMlJpUVRUM1d2TnQxdnJDTVVHeE1ZWVphWVFoZXdQc1NmQmdfLXZTLXV3QTRaQ0p6UXhwUkdQVllZQVFrX20zVkl6TmJQV2tQZndHdEdaQzZhMnpySVREcWliU3dKaXQ5Njlfbk5EUnRGME9uR3NTTnI2ay03a24xSmpSN0hwZEdrZDIxZ29MS1dPeWMyTnFSa3dVckM0MjRKVXl3V0I0UDBrR3VDQUtTeWdGQ2ZsOG9sMjJyUDlIM2Y5QTRMdlhIU3g4RzNuNWRWZldmdA?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHJlVTRjbHFLV0t4dWtYcDJLeTNJcC03UE1mR05EcmpwWVc1dEVvcnN6SUNxd0tSaEcwOU1aRV9jdjQ3NjVYM05Lb0NEd1lmOU5BUk1fRFhaTjFSYVM3bGY4ZExtVXRZcmFCMnlJWkVGdXN1RUVwN1d4dUsxNUZ5N3hxSmIzY20tbThXRlpiS1lCMkhxNXhZWUN2YmRjWW5sY1VPQmlyZGQ2NTZBWGc?oc=5",
+        "https://www.tikr.com/blog/the-sec-loosened-the-rules-for-data-center-bonds-more-debt-is-coming-for-oracle-and-coreweave?ref=yahoofinance&tlnk=yf-261216-v2vwp8px"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "오라클 실적 발표",
+      "topic": "오라클 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "ORCL",
+      "score": 41.7,
+      "related_keywords": [
+        "오라클 주가 전망",
+        "오라클 주가 토스",
+        "오라클 주가 하락 이유",
+        "오라클 주가 분석",
+        "오라클 주가 가격",
+        "오라클 주가 최고가 얼마",
+        "오라클 주가 상승 이유",
+        "오라클 주가 숏 치는 방법"
+      ],
+      "source_links": [
+        "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755?siteid=yhoof2&yptr=yahoo",
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUdSZEo3ZThmb3lMMnIwVU5aZERvSjhYLXg3MjNFMGp3TVZnTWpMMjFWUmJLOGU4cERleXhMTW9DdzNYSXU1RkZVcFNxYzFjMldiWHA4LWZLa2VWVFY1WUxYeDFuUTdzSmJYX3VCWUpiZFRWNmM0dnliZEhYNWswNE1oMmpMaTZDMTdLYk1aZ2pmQUVnWjdOZEZlaFM2a252cGRuV3RydDJTT0JDNUpfZzN1UlFFQktVTV9iMkhWaFBYMGJnY2dBTWJLWkpxNndp?oc=5",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeTc4SWU3Q2FyS2EtOXlMay1lU1lYMnJJa0NpM2tXamtYcWhhSXI1WUxMN2dfUDg3U04wUENzQjNEQ201a2Z0OUtvU3V4YV9fR3o3WllaTDNJVUN6TkE2MHlSOGJQUEJ5VGFodHN6NS0zX2tCXzBxdWVzaEJsaFNHTThtQXROLXdJLUxfUWZDQThFZkZtcmM3SFJfbzhwQkRUQkpEdExnbUNnaXVjOUV4VkFpM1BBYzM2?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQU42YXVkTW9XQm5peU4xTUNsanRBc05fbmNaVjRVUnNERnN3UEEyWmlyaDgzSmpWUWNIMHVzSE9PTVlFd05zNWQ5YmpIVHExc0tBUUJlQnBINFdjQ2xZRmlhbnVMNlBBc1YzblFZM1ZCa1VSMlZudnVFZ0ZYYTdZaFFBLTVGOENBTG5jbXRPWXRteU82OHlqYXhKRklEM1l0VkNBOTlQSE43UHRyajM3cUhxd0g?oc=5",
+        "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Rocket Lab 실적 발표",
+      "topic": "Rocket Lab 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "RKLB",
+      "score": 41.6,
+      "related_keywords": [
+        "rocket lab 주가",
+        "rocket lab"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZjlwUkdyQl9JdEhhcUtzMGR4QmJZV3RoU0ZuVFZHbFkxSmlCUVVrUHFoX2NLdHJGOWlONG1EQWdzelF4WFYyRzhVTDR3RFFoM3Zvbk9uXzJGTE9xVmljT2dsbmV5dDNmYldqdThuZG5PTVVTa1BPeEJ4bzhxYkVvQ1U2aEx2Q0ZlcWRhUkREcXR4VXlYTWF4QkNCcFFIOGJnZzJ6QnFQZnp0MEhNQ3hseTBHRXVHeFFQQlpjUDQya3g3OW4xY2hZMTFocWRLNG41bGFmUFF5S21BeVNMejJ3Q21XSUdXR3pJOHBTR2t4ZU1zcjlGT1VCZmJlTU5BUQ?oc=5",
+        "https://stocktwits.com/news-articles/markets/equity/all-good-retail-investors-shrug-off-rklb-drop-see-recurring-revenue-upside-as-rocket-lab-iridium-deal-nears-close/cNdTU4SRacP",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2kwQ29iSThqM1ZSUkM0LUFsYWV5bzRxUUt0bWk4VnNQVFY2SVk4X1RyVTBmUlA0WUlpN0FnX01VLUIwYzd6YldoMHBMTHBLbEJ1SEdOSkF5dDlFeXp4MHUtMU9PVEhMRHFPampXaGNaMWNpd2h6ZE5iWE9QODhEVmxtTENRNTBoWUZGcG5JWDFXa2dfS0NkNWJmQVZqMG4zblVHUWZwSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX1p3d1ZjcmZDaV9ZT0cyOXZ1aVhtVHM5d1ctUDlENGp0bFZmQkk2bnhCVWdjb3VVTlhVLUphZ2tIdk0wNXlsUkkwcjIxWHRSaDYyMUJvT3NMc2JTU3EyZXN2TVRFX29CdGlnVDczZkJkYm5kR3RWYWtTZ0tqT0tQaFdTOXpQYkRhaUhZX29wWkpsUWsyTVJzSEJOdF9iZndmZ1U0aVdzeWVHZw?oc=5",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-rocket-lab-falls-after-fcc-clears-iridium-acquisition-amid-financing-questions/"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Sandisk 실적 발표",
+      "topic": "Sandisk 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "SNDK",
+      "score": 36.8,
+      "related_keywords": [
+        "sandisk 주가",
+        "sandisk sd카드",
+        "sandisk usb",
+        "sandisk ssd",
+        "SanDisk High Endurance",
+        "sandisk extreme pro",
+        "sandisk 1tb",
+        "sandisk 외장하드"
+      ],
+      "source_links": [
+        "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wbXphdnhaamZGalFxQzA0Qk10SWs1MnViZ1NPREU2aGlYNnZsbkROZ2NKS2JsYmRCekt2UURjTUlFVW5qbzNYUU8zYUdJVUpuZ0prdm9pT1VQU3poXy14c2ln?oc=5",
+        "https://www.tikr.com/blog/sandisks-margins-went-from-30-to-85-gross-microns-are-already-past-that-can-they-stay-there?ref=yahoofinance&tlnk=yf-261216-2w8p5qw2",
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUmswTzhLQUcybHVCQlJkbEYtUVBsLTFZbFBmQzgxRTdxQnNoazFtX002QWQ3Q2FNMW5BNWlPUVRxYU15N1lIWnBuNWkxRmdnN1BYcmQ4V0gteXpiOHUwQlJSaThsdkJNcnBMVlFfa0NyYUMwY2NDZTVzTExKVFk1bXBUNnZ2SWNlS2xIdWNuR2V3SEM3aFVTaEs0dU9qc2lMdy1FbV8zMDh2SlpvcGdLc21uWHlXSDNCeHVzS2RRem1aQ19rUkVWTlBLbUw3WC0yNG02dEc1X3M0elo3?oc=5",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "GRAIL 실적 발표",
+      "topic": "GRAIL 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "GRAL",
+      "score": 35.6,
+      "related_keywords": [
+        "grail 주가",
+        "grailz",
+        "grail",
+        "grailed",
+        "grailz 패딩",
+        "holy grail",
+        "grailed 직구",
+        "grail 뜻"
+      ],
+      "source_links": [
+        "https://finance.yahoo.com/healthcare/articles/grail-gral-cheap-following-fda-011356808.html",
+        "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnJwWHloQnlGTFEweEVFc09fV0FuRVpTaTV4NGlva3FWN2YwZG04UFdVNG5TRVZkTDBtZTRUaDBhYlZJSE1wSkw4UlJ5dnBpZWtlcDB3dmlvSVpPMjJSTTBxZGZTNnZUd05IalBYbGl4WHo5cGswM3VfRjRqejRReFVBaDl1cTQ0RTB2OU9VS2IwWXVlUnlJVlFxQldVMG1GS3R1RnJVV3dDRjljUFlB?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmZKY2dIamNSd2UtQ1ZGcHBvY0pDT3o3ZkptUThXckktaGstS1B0aXpibTczN3ZfUEZIT3lrcEV0dzVXUTl1QWJoMmNpamlxOXVrcld2WWtNMTlSbHd3ck9QdmkxVmFXNXJXMUpKdXNBcl9TYlpYYUh2ejRka2pMblFWcmNQZ2JpcF9YbmpEbHR3V1NmOGlGRlRFclpFaGpsbmdPXzJieHl4TWtZNU5CYVA0YTc?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2JiRzJXLTY3SDJNNWVmTWFNRVgwQjZKZ2FSdV9vbWdMdnZJY1hpMEp6QUpQQkdSNzZNOHFsQzZoN2NEbTRvY0hjREh5dzBGMVMwV1RpVHdtajgtSkN5U09QNnlaV0F1aVJDNmVSYTR4NC0tdmkwTUJLLUVOMFZTb3czMkF3N1p0LW56dFliQmNVcFZDSTFHNktn?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVVkZkM2ZWozcDJXcnhQN0hQNFBYeXVpZlRJbzNrUzRYM19fd2lQWmt3Slo1R2FYcG5TMVM5bGFOckRTaEhzRm1vNUJ4TW9MdmRBQ0lJeC1zd09Sa2FNa0xpRTV3dncyUUZnazBoOVlJSDFQQ21vXzJ5V29nWVZibk9OQTFUT3NfM08tOWVOVlNKbU5TT0NiLUsxeWc1dw?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "애플 실적 발표",
+      "topic": "애플 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "AAPL",
+      "score": 34.2,
+      "related_keywords": [
+        "애플 주가 원화 가격",
+        "애플 주가 전망",
+        "애플 주가 2000년도",
+        "애플 주가 원화",
+        "애플 주가 최고치",
+        "애플 주가 상승 이유",
+        "애플 주가 토스",
+        "애플 주가 가격"
+      ],
+      "source_links": [
+        "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/?utm_source=yahoo&utm_medium=syndication",
+        "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple",
+        "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzJucHN2SHNqd1JfZnlZZExHVlRYMW95RFdMbFl6ZU1NWmNfYUllU0ZwclI2Z2NoLUpscU84SUxqMU8teXFqaXd4bnpUQmVGUjhxMzd2cXhRSFA4LWpYR1lITDlGLVRmYWVUQTctN3F6cTJIbm5lelhlQVJ5OHAyYVFwSDhYVkVxY1RfaS1jaTdJdW5MZHBINU44MmdiZ25SVUNDU1N6QVdEbHhSY2xhclgwekVIai1FU0w3ZHAtNTR0bGI3dVVUTExzUlpyTDk2RUxwamNOWQ?oc=5",
+        "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Xenon Pharmaceuticals 실적 발표",
+      "topic": "Xenon Pharmaceuticals 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "XENE",
+      "score": 33.9,
+      "related_keywords": [],
+      "source_links": [
+        "https://finance.yahoo.com/healthcare/articles/xenon-pharmaceuticals-stock-bull-case-012547691.html",
+        "https://news.google.com/rss/articles/CBMibkFVX3lxTE82SDRnNTFMOTdqc1Y0SzV0bThhSzBNb2wzMmpNQ0lOSEF6Y096b0oxOG1rOXE1WmFrODIzOG5vMHdNMWI0U0w5LXpsb2ZhejhOTjMwWEdTTE5ZMXZOUTNMSndCWkRtQjRZWU9udWV3?oc=5",
+        "https://www.investors.com/news/technology/xenon-pharmaceuticals-stock-depression-treatment/?src=A00220&yptr=yahoo",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNGdVpxd3FlZHp2WVBiVmM4b3V0SWF5aU5YejJYZlpuLURVMkFtSXFNNzV3QTVCay0zVHQ4OU9lMnNWS1RubmwxR3BkS3hkOENZUG5LQnNTNHU4WjJpb214bERpb3psRnNLUVhuaVg4Rnp2bWMyTkNXUUVUTWtYaHlFN1AtNUxCdVFiaEU3ai1NbmItYkE?oc=5",
+        "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205101479.html"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Cerebras Systems 실적 발표",
+      "topic": "Cerebras Systems 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "CBRS",
+      "score": 31.5,
+      "related_keywords": [
+        "Cerebras Systems 주가"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZFNzUVZ4NlJwQlAyUFZHTTM1Mm0xRnNmRlBTSnp5TGxVOV9UZEpwTm1NSnFXVURsVi0zZ0N4bHE1ajkxejdpbzItQXpPdUdlVlZPeldPNU50dW4zdkI2c0ROUXkxcjB2UHg5YjFuMFBUNzBpQjRpZ0JhUUh4S2tlOG5wZFVVM1dIaGFhYy1nV2huRUJtRDBPY211Q1BHWmNDZy12TlEydnBOYnQtTWV2NDhTd2VjOG5yVWhZWnFmWnF6MVB3c2NfS2Q5UlplX2tsTnfSAdcBQVVfeXFMTXBiOERHR2ktcElfT2UzOFlkZzBmQXlnQ0ZfeUtlNDhxcU1sMGxZdWRSaXlocHFldmgycFZNQWlZTGg4ekRhUnk4NzF2WnBrN2ZPaDV0MkdMTjJaOFFqN2puQklLU1JJQXM3X2VaN0dxcDc4azB0QVotck1NQ1ZLWTQtN0RqUk9YaXd3d2dxU2VLWF9jb0NLVXlpWHA2aG55S1VORG5xZmt6dGVleEhiUk5qbWU3LUhUQ3NCRlhBSUg5UFlIa0JxV2tMbU9jRGJDVDZFUHFBZGs?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkhEcnhzUklSdFFCWC01ZGtkVGJaTkhSaktZRGF5T2hGNkJoY0h5MTJkZHVWTkZlOFYtYTB2bUNlMWNiUHozaVpoN3ROcHNwakdpLXhvUW5mMjVWZVpfNHNRa2VBRkU3U0E5bzVpelZ0U2NGT3paSm5xclhLSC1oTVBCYkg2ekhyOTI1NlhGdUJMQTR6aWxEaDhoTGdsTjZCTHNKbUZmRDdaYjg3V3J3d1VIWWpwbHNDQlE?oc=5",
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYzdsb29HYTBzZ3lTaUtfSnZPRHQ3TUJaVFh0T2s1VHk0aDlTNzVtZTNHMGRqWTdMejRQWEFHVHFfNERNVjJlWVA5SmNTZ0p1OTFZbEhSVnhEYUdYSndMVkUzUnhKbDc2R1YzYTBEVG1ITDVoQjJnNGhqc2ZzZkJXakZLRE5aQ3RTX3ZxRTRSY3UzdHR0dFBkbFlWNml5QmRTV2N1RUQ0MngyeThvR1RfZ2ktSV9MVVdGNUVPNmdCLWltUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2RHbGo4WHZvRXVQd1k5Mm50NG5rZDZycUl3Q05EVjhDYVZqXzFhWXlVd0RFREZPc1VjbkhHczNIaWVSSW9BWEdtTFlCRWVOdHFzZE1LR3lPZ3YwTExndVBEMUdiV19GY3lPdk05M1gxUXNtUUE3SlJCNEE2M1ZuQWJwNVplUklUdU5jQk5FdWdscFZTZVNEa3NtYUt1QV9DaUdTZVFxc25nRnRmSmg0TnJjX05iNGhYOWVHWWtFV2JYN1FNWDVkV1R4TWRvcU0?oc=5",
+        "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-211441698.html"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Alkermes 실적 발표",
+      "topic": "Alkermes 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "ALKS",
+      "score": 30.8,
+      "related_keywords": [],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdld2Uldyb0pBLWcxbGJ6WXZybm1Xb21BUlBtT3dMYkVmcmhoQlZ1Y20zaXZwcGNsZm1XRFFObUhmUllzLTcwbUZmenZGbW1wb0h5UU5SeXQ1YnE2NFpUZTM5R0JWOVh6dElsSWxDaERDXzRYTmY4Z2tYVzZwNlUzTnB0NGh1MFhTZTNpbFlTZVQtXzhUNjNSZ0RPX0M1eW0wTGg1c28zYVdIbEktWEc4a1lKMXpZMzJoRGdJZ1MxUGk0QnR4N05zdHdyU3ZJYjl2UDRoQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0xEU29PTTJ0RkJjVW9FWUVtT2YxbWdPRlhCWnlyek5uUGlpenNNVXVsdzZPUXFjenpZanYwWi1sSVk1cEZMMVN3SzVianJZVzJRZHQ5SW9yRzF0ajNuSmh2SXdEa1pSN0lNb0xzZnllNldxTzJfTWdHVWVqUEdtX3JmZ0t5c2lYbFR1T0tyZzhOZDhrV0k1aDVOTVRadjhqRHJ5dnJpQ2JieDRpZnc?oc=5",
+        "https://stocktwits.com/news-articles/markets/equity/alks-stock-clocks-best-day-in-over-10-years-after-outstanding-mid-stage-sleep-disorder-trial-data/cNdGVO6RacR",
+        "https://www.investors.com/news/technology/alkermes-stock-idiopathic-hypersomnia-treatment/?src=A00220&yptr=yahoo",
+        "https://finance.yahoo.com/healthcare/articles/alkermes-alks-undervalued-alixorexton-phase-211211585.html"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "Worthington Enterprises 실적 발표",
+      "topic": "Worthington Enterprises 실적 발표 핵심 정리: 매출·이익·가이던스와 주가 반응",
+      "post_type": "기업실적 분석형",
+      "category": "미국주식",
+      "ticker": "WOR",
+      "score": 26.1,
+      "related_keywords": [],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakp5RUItR08zcVhXeDZSWXU5cFMyM1FKYVZzU1NxRVkxLS04aGhvRF9YVXVqSWZNYU94UTBPYkVlYmVSNENKaUNsbDZNZ0Q4QzVXRXFfQzhQNjVjUXlyN2dVSm1PellVc3lsLVQ1d0tCM01uQUtRd19lX2JnMWxLcWVtYU5COUdnQ2pjbURETXc4MjNNWEc4UUN4ZlFrVFVLTU4yQXU2LUhCdHRyNXhhR2NOcnpfZW1vTE41T1VnVUdtTkU?oc=5",
+        "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaW9xc3lMbjdvMkMyV2h4dFpIVGdpb0tsTERZQ0I0UDhuSzVET3NDMndSRzRHUUdZbmJRVTVTRUhKSHkzUFdoLU1Jdy1xR2JMM1lnUWs3SFp3WGVfdlMxWkUzV1J4aVVoSW5mNi00bENjekg2S0hhZXowLUpxckNTY1pYM1BocUVPQ1hMT3UweHVOdzhpN1RfUEN1VmJPbTUtSlRENlM5YW5ROE9HVjV0MUg1c1dzc2tqNnc?oc=5",
+        "https://www.fool.com/earnings/call-transcripts/2026/12/16/worthington-wor-q2-2027-earnings-call-transcript/",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+        "https://finance.yahoo.com/markets/stocks/articles/worthington-enterprises-earnings-analysis-questions-210023247.html"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "연말정산",
+      "topic": "'연말정산' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 73.8,
+      "related_keywords": [
+        "연말정산",
+        "연말정산미리보기",
+        "연말정산 기간",
+        "연말정산 환급금 조회",
+        "연말정산 소득공제",
+        "연말정산 계산기",
+        "연말정산 시기",
+        "연말정산 뜻"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE45VFp2Y1RjTlJ5UTV1STROVlVNcXVEeDVqVGUzal9KdFdGcmVUVVdpU3d1OWdCQkdjeVNmaXBxMlhoMVVzZ1o1VUNvb000N3Q5UEpkUU9nTTRYRm83Q1FoWXJROWtBV1JYNXFZZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VRjkwcC1FX0xyXzF0VG5IRzVHX1JvNzlhVENBUVBYRGVsckNJckNJYnBZMkNURFM4ZXhteEtyeF9UMzdhSGNoZFczQ25DUGlqY1RscWo1NVFadktfbk5zR0hicUdEZGNVSlE?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NdFhpQWtUZkxGY1pTRVljZnl1VXd6NzJUMDRHUWJhV25KXzJPWk1qZlN1ZFNlNGJJMHB6Tmt5cHBmcWM1LVk2OEdMRTFJZWNGTnF4V25R?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiNS13aTNScGVQaUs5SzRsdnRJbHZmak5xMm5YNktsZFVsb1BwaktKVkdxanFUSEx1aUdvTy15Y1NtcjZaSTJ4OFVEUjRHYzF1WFQ1QlFod1BCQVE?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5emtXdGRWVjZTUHRXSTJDaWpPQ0dtSk82QUhqamk0ZlZFUGpKNk1uNm83MU5aRXJSbmVWdmxmLXJfQTljdnpSQUFpendBQUE4Q3JSc2JlSkdVMEExd0h6ekxwNzZVVVpUUy1OalVVWlc?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "청약",
+      "topic": "'청약' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 67.7,
+      "related_keywords": [
+        "청약홈",
+        "lh청약플러스",
+        "주택청약",
+        "청약통장",
+        "청약 조건",
+        "청약",
+        "청약 뜻",
+        "청약 일정"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DTzZWNGgtYUp6a2phY2dybnZOczNvMGFnU2ZUVlotNk9kOW5GYVNhVk5tUmVVSmVLazdLX3JSZTBXNW9oakwtaktIbzNGVjZXYzl5cURWaGFjQlJyR0VPQUZCUllNcHZEMHfSAW9BVV95cUxPdGtQSjBPX013dUxocnpmY1V1UmxVYlZ1TkFrOHdHQnRYZDZhbTVMYnRzOWlQUGdjZWozeUhrNGxXSDhERjBZaEdFNlpNczRkX1RiSUx3aEJfbkZLYXBLMEl1a1RmdTg5SFA1VDhBczg?oc=5",
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iX2hHZUJkanRnT0Rxd256Q2NLOWlPNW1kcFRRSWhQZVN3YVRjNXlia3NCbE9zc2dWMlIxRVhOYTFFaG9vNTlmeEV3RXZZekJzQnU5WXQwSWtPMk5B?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BRjMtRHozZ1VzbGJMODBhSENyUVNEUHRPLVhWLWt2azljWlQ4WWVZM0ZCSlU1eFFxOUsyUXBUajNGLUQ3alBvT211VE56cjFTTGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSTdSOUJzZTdyTG9mSHpnMlZxcVVTOTZKb0dLTFE0cXgzNTFOQjdVYi1CWl9FakhpSVpRVnNtaUZ1blU1akx1V1A0a3EweFE5WUMxN18xeTZIOGxiVnc?oc=5",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIVFRjOV9ZRktjWlIyaUpWemF4dmp5RmxNalpicnl0SGZ4SHg1bzlsOFdKSUlWV1JTMUY4aVJfcFhhcFFfSWZGbVZsT2p4Y3RiQUg0eQ?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "퇴직연금",
+      "topic": "'퇴직연금' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 67.5,
+      "related_keywords": [
+        "퇴직연금",
+        "퇴직연금 DC형",
+        "퇴직연금 수령방법",
+        "퇴직연금 irp",
+        "퇴직연금 중도인출",
+        "퇴직연금 해지",
+        "퇴직연금 조회",
+        "퇴직연금 의무화"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zZHRneTR1TU1FNUJIQXVtNURPR2JsczBfcVN2eDRvYjNYZElvZDU3VWdUZHUybmthSE1pM2ZpQ3dqMU05cUpqYXhHeTM4a2sxczZIUUN2UGZwUE96aWJDYThTWEs?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhc3phb1JIWTUyUEZqMTBsWlBVd0JtNkpHS1BETE53Sy1mLTJnZ0dPbjNMSGotQl95bThmV3JsNEpuTDlKbXlIYy1jdmpHTHV6cE9RM1pRSElla3c2N3pTWVFzUzVEUGRSNFJ2RjJpVjA?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UaWY0X0Y4Y01iOVpPOXpzRGFHT2RYMTFpcnotck9jYi1MZUVzWE95V0t5TlJaeGd5LS1HV3dadTBqQjJxWDVGVUJJbmx5c1ROVmlaVi1haG1Xa19oVHNfVw?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaTzk4QnZrRzk3M1FKbGdxTUNFNlBJTGc4MlR3NmJQMHBaeDlCMmlsWGRuUjg2bUxKMUgxSDFNano2RXd5SVpGUEg3WVJSWkdlNVdHT0JGZ0duVkFRaWEtZWFMQWZYeERWYUhB?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvR1A0My1lTGFNVlc0VW05TDgxNlNsVEZxVmZqMHMzZWRBZHo0WVc3RGpzZW5sMnFUUGJPbmVvR0FFWHhidzRWNW1sUWUwV3dxYXNaMnFRWE04bVFzS3owZHR4XzFGVEpCLVdN?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "국민연금",
+      "topic": "'국민연금' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 61.6,
+      "related_keywords": [
+        "국민연금",
+        "국민연금공단",
+        "국민연금 납부액 조회",
+        "국민연금 수령나이",
+        "국민연금 수령액",
+        "국민연금 조회",
+        "국민연금 납부",
+        "국민연금 해지"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DMzV2bHBQTVV0MF9YT1RQdXhOS19BMHF1VnBqODNXd2hiQ0tiQkhCMDB2emFkNmdsYUItNURFZmx1dWVvRnhmU3dMSzdSUmV1d0poNHdXUHpZdkJsRVhPaFowRGswbDlEMzU4?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XSTY5aWdiSlBpal9WTEV2enVGeUVyaHVRTkEwY0NvVENycHBjdWo2M0hnOTB5OW5fRUt0eVhFSGM2UTVKVjRkcktxZnN2UGg0LUpyWXRwbUVUWDJJSzY4emZYeFRfYTE0b3FucQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YMExrMzJRQVlZQXk2NTB0emtyOVU2WE1BUENMaDhWOXFiZWllT1FTVzRmbXVLNDRhRkZfeTlSM0FkdWRtMkNMeDVLN2tQZXdOMEU0Ni1nVXE1bmNXd1hSX3lqSThWX0ptRXBFZWxuNkt1UWZuaXfSAWZBVV95cUxQeVd2c1RqdGRET3l4RnBJMFZDMC12WS1XaElvekpUcDAtaUtubnZFSDJWOFRoV1ltMTE3NFAwZUVqTl9ib2lQLVh4d0J6T0cxaFZHVUhyVlM0OEhXeF9QNHpLNzhrOGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RYTY0NDY2UDNKeUN3SGxhOUNiR1RyOU9TUWhSMkNtMnY4QkZORDNidGVjWm5ua0UzZzhsZ0dCTERUOFZqM0tveFE5Z1ZJU1JRUFdSSzNoZFlqTUdBcWZRdHh0ZFpCMTJ4?oc=5",
+        "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhc3phb1JIWTUyUEZqMTBsWlBVd0JtNkpHS1BETE53Sy1mLTJnZ0dPbjNMSGotQl95bThmV3JsNEpuTDlKbXlIYy1jdmpHTHV6cE9RM1pRSElla3c2N3pTWVFzUzVEUGRSNFJ2RjJpVjA?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "물가 상승",
+      "topic": "'물가 상승' 최근 변화와 독자가 챙길 점",
+      "post_type": "이슈 해설형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 52.5,
+      "related_keywords": [
+        "물가 상승",
+        "내년 물가 상승률",
+        "27년 물가 상승률 전망",
+        "물가 상승 이유",
+        "물가 상승 원인",
+        "물가 상승 영향",
+        "물가 상승 폭",
+        "물가 상승의 원인"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE1oVUIwZXVIUzBIdDlVbVFaMmcyLXpSWVVQTkNEaWQySHF5MjNteUhoOXBHQVpoWHc5RGkzQzBVTVlXM254QXhRSldqYTBwWXpfckR6NDJoYWh3U3BGejRDcmQxa0gyS0VaVkRUSE5lV1NlZw?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xaHNnRzFQNnlhVmJsc01hN2Z0b2VpX0hwRXhHRFBpZUJQUTMwbHB5STNGT0tDLUx3MmxSRTVfOGhkOGNma1hJVV90NHp1ZmY5cVI3cV8yVDI5akXSAWBBVV95cUxNSHh0SlN6aHJERmtvVG43b1FDV2tkeG1lZzR1UW0xbnRMSHc3VjlkcWpiMUgzd2hidFZJeUN5d2NiYU5Wc2kwTGNKeFR2VHVpLVB0RkQ0SnJqelI2dGstbTc?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yT0hFYnFtRkh6aThrXzI3eTZZSGJySTBTRlg0WU1oS3RfQzRlc1VzTFRUVVZlYnF4V1ptVm9TUnJUY2hPUldtRDJFUXctYjhpZE4wUlg1RmxrRDliQ2trMzlDTU5LdFVIa2pVeHNOWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkczJIbjF0bXJkMXRhM2tzNk5SelBSeXhnUWMyT2lMOHVMR01EbXpYaXhUYVMxOVZDWWJsRmhMX3FZcjBnQXptSFJCRHR6a0hwcjF6YUZiMkZWcWllbk1Wb3dNU0luSl9J0gFuQVVfeXFMTjR4cWZxYU9sRTF2blZiY0dDTllvbVo0V1BzMjM5NTNoXzBQcGNKYTFiMVFnOEhIbzFVaFJoRnhmbHZLZy1qS1JtZ1FaYjU1QVdBMWI0cEFfUjhMUU1wbTZkZ1dPelpLVG45YzhNU2c?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xVmo2WHpVLUtfZU1saE5LRlZodlJZSFVNckJPOWptVmg5SU13dHo0UWhjV2xPYnpNaW51SFY3NnV6ZklxaGdmWkg2cnowME5GaDhOQ005YkdYS0pJSmpQZzhVVGlObGV2Vzl4aQ?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "ETF 투자",
+      "topic": "'ETF 투자' 최근 변화와 독자가 챙길 점",
+      "post_type": "이슈 해설형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 52.3,
+      "related_keywords": [
+        "etf 투자방법",
+        "etf 투자",
+        "중국 etf 투자",
+        "ETF 투자의 모든 것",
+        "etf 투자 뜻",
+        "달러 etf 투자 방법",
+        "etf 투자방법 계좌",
+        "etf 투자 책"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QRVVJWFlWUE5SZkM0WmNoRDRsOEZuWjhmY2xCVmNodHI1bGVvVlBhOGpTUml3b2otT2NtMnFHRXQwUDl6M2RNMzdqYmRLVzB2VlR0cGtVaVRKdk1wSklPdUZheVM?oc=5",
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oQUxxSno2SlhIRDVZbXd5LWdLMnVPbXFXc0toaEhkVU96Q21oNHF3TGZUaWhISTNybnczd3BxUlhNekp6NDF6NThvMDljU3NmcU8yRnZoZG1hZ9IBWEFVX3lxTE43c2xaR3lqQzlpbFh3R1Zqbnl3cDVsZFFQSXNTNTh5VXI0VTNKRmxKRlRjNVFZN2tfRUlZZ3R6b0RSZFI1bVRudXl5SlJGdUFzcndkTFNjaUE?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uZkFrd1ZjeG52QWJldHBYU0dsZldlcXNxcjcyenlqUEczTXpKNG1TeTBpcm10NUhaVWRMUFFRbnBBMXNYLXJabjVpZjZpOGw3MXc?oc=5",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EN2tqVjNLd3dNWEpxQ2JuRmdDNW5PZWlZNFFiR2FYa194ZWkya2wxUjVLSXN1OVJlbTM3WU1xYnB3dDRBM2xqaG52eDJpWF9q?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Za1NzRk93MTNaZHB5dU9aZGlCbTVnY056SjZIVmpDVEZZTWpVTTVFU01zMnhhMW1oV2IxQ0RwYUROLXV3UW1KV3FCWGlmbEYwWmd6eUlkVkQydE1nV3JJenBEck0yTy1UWFE?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "금투세",
+      "topic": "'금투세' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 43.6,
+      "related_keywords": [
+        "금투세",
+        "금투세 폐지",
+        "금투세란",
+        "금투세 기준",
+        "금투세 시행",
+        "금투세 시행일",
+        "금투세 대상",
+        "금투세 세율"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mUEpUb3BXT1BBUnFoWm1tSWlGbnFDUnZIc3lRaFB1ZXgyX1VCRnlGajNpUDdkZnF4Q0o0dHM5QWloUEY2RVBPdG41bVI0UVVieDZSUE95c1BSdw?oc=5",
+        "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1URGNnaDE2YTYtZm5XMVhzcFB4SlFEWlVmUGxYbFFlQUVlQmVoc2NRZXZPbE9yV1d4ZUR6Vm9QSWQ5bEp4NTRtTHhTTXItZkhRVlhFMVF3SU50VEU5MXZXUU1LX0U?oc=5",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51M3oyeUQtVS1WZm1pREZBd0lGV3k3VnNPQ3JRd3hDSEkxQU5Idk51dGJDb3p3TWRsaUNOYnlmNjhXeWFleDdlWUJDeTVEWnBGQV9VdA?oc=5",
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rZURHdjdPMzI4X2k0NmhPVTNGc3NCN3R1STdFV0NscTN2V3loWDc0MHpaakhBSWtJNVJacE1kU2hTUThZdTduNjlheXZqbm9sQmt2VWdnNlplN3RmaFdZeXpuekFZVmN2LTZxT0dPT1hqcVk?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYSG56M01xNklyODgzSlVkbWpheVFLWGV3aU1BWFJ3REVoZXpmdC1PTDRwYWY0QXh2NzFIWk1CcVhhU2FlX1JCcUItZGZza0xCVTBaNjRobFdvZ0tfbElR?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "기준금리",
+      "topic": "'기준금리' 최근 변화와 독자가 챙길 점",
+      "post_type": "이슈 해설형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 38.4,
+      "related_keywords": [
+        "한국 기준금리",
+        "미국 기준금리",
+        "기준금리",
+        "기준금리 뜻",
+        "연준 기준금리",
+        "일본 기준금리",
+        "기준금리 인상",
+        "미 기준금리"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSjBvSjRBWVBtbDhQZm9SSGxKbVBwY1psd0JZV241ZFFCUkZtZlk3Zl9TSk5peF9xMVhBaFZWUFJuZkpWS1VRQkhUTl85dng4VDZrdlI0QzRwWUXSAWBBVV95cUxNUXlHTWtCcGdUazNDMGtUMEM4bTVYa2g2TTJOdFFTMjdacEE0WWpCT1JaV2FqUS1vMnE2TmZIZE84VGF2RXptYWlDSFlFMjZodWdFY2RwdGliRzk2bG85MHc?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53eWtlbWFrV1BJTkRncXFFNzRqaUZOZjNrZGc4OU5lalNPbDhMWjlzUy1zSzllZFI5bzd6VEN6TEdXNTZnc2ViMTZ3RmxrMzNTdzR2bzA1bFhwc2l2dUdwNdIBeEFVX3lxTE55OG5JY3RLVzlldHU1Snlab3hCQkNGaVdEUVpRUGxidC1nWUotNjNycko1QUVqdU5EcjNQUjhBUjhSaTNrRkFhWEFIS2NQWmtfVTE1X3RJX0hfWVUtUTE2eHZXWWhKZHlfRi1wWl9kR3ZhTnVSMFFGRg?oc=5",
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82TDlPSHNnd010bU5qMjFzWVltdjBwNnd4QTdlTGJTcDRkZUU2ODBtWEk5ZXQ2MXAtQk1aZms5SzFkWGtwY2xSZDBReGpzMVdubXdUb0pXejNfQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMickFVX3lxTE9wSmJzb0dfYUVtblBMd0puSjRSaDI0eTZJdXJ5dXo3NWFtU2dwREdoNDQtQWxNQnFIVWJIY0hVQVZ2SmRucHlvXzJjR0k3eU04MU84b0NITUFwNE9QN01JWXNCb3NwT3htLXZGM01YOHBiUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkMU43VEw1aENicU5pM2RuWmdodjZJNDNsc1NYZWg1eUlfS2ZaVTV6ZHlKV0w2ejRzUlJvcHdlaUNzYk9ydFVnWUNZNkJGZ3VYRnU40gFYQVVfeXFMUGF4UDFYOXNzVk00eGRKS0E0UGRIbi1kRjA1UDRTeE9UaTd0aG5fcHVxVVZyNDloN1BOZndqV3JfUGlURnlxRkRSV2lKMEt6eExXY3pLZFdpMA?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "IRP",
+      "topic": "'IRP' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 35.4,
+      "related_keywords": [
+        "irp 계좌",
+        "irp 퇴직연금",
+        "irp 계좌개설",
+        "irp 세액공제",
+        "irp 뜻",
+        "IRP 계좌 해지",
+        "irp",
+        "개인형 irp 해지"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2eTBaVVFnZzJiSE45SXRBb0g4NTdSaEQ3SGRYTXdiNmF6dmJSLUNkZnVBdk8zRkpTRnlFQ2tIQ3RaOTgzTFQ3bVAtTVRJcWRJYW5BVWFRWGlZTWU0Qk85dERRcC1lWG83V3FSWE1ZTdIBc0FVX3lxTFBCeEJUYno3eTUwamt2TUYxNVFCQ1ZqdkdzQW1kVkJzS2w0aWRENkwwRHBTM0VJWVBJbjRrbS1aM0ZHNUtsZUhWbDhDU081WVdXWFNxZFBybE85Z2N0ZHJpZVhkNmxCR1Btem51MTBnM3E1QlE?oc=5",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE54dHpwTDNEQnFNMkk5eldyTHZWd1pacHE0ZTJQWWFsUWFla2NVVkpiR1JxZHA4cW4zWUZUTVZnci1nQU85SThJTFljOGNqWTV3b0lIbkV6M3NubGVISTgtSEwzZ1ZXMWxMMDkyX280QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VcFk3N2J3UHR5WWZ1LVlld1pmejIwSmlQMzdfUmhkUlU4dE5NOEt2aV8xTkw3cjU2WVgwOC1nVkozOVRyRXlnUlh2TFFXWWdLd0hESzUxNFgyUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3c1eEtOWmRTX2R3UWNPOW5fSk1fblc4TGxHZkFCa2g4N0JuT3cxVzRvc2V5U3ZGX3NRMlduVkFabkJCNzNpM0hpTEF2ZFBROWJNMGU0ejZHWFRvUVVVYzBxa3Q2QlBRRUZ5eVM1OGRJa0xBZHAzSURuTVR1VmxtSTZLQzBtYWZEZm5xQ0dn?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoS3R3ejVZcVZNRlRIeF9tZDhlZEtndG95eVg2NExOZl85ekdlZ0Zwc0RYanpJYk80bXdCa2RwVzlkNGdlNkxXTmNFUm9adUlyTnYwWUZ1VWtzdUE?oc=5"
+      ],
+      "demo": false
+    },
+    {
+      "keyword": "대출 규제",
+      "topic": "'대출 규제' 최근 변화와 독자가 챙길 점",
+      "post_type": "정책·규제 변경형",
+      "category": "거시·상시",
+      "ticker": "",
+      "score": 33.8,
+      "related_keywords": [
+        "신용대출 규제",
+        "전세대출 규제",
+        "주택담보대출 규제",
+        "가계대출 규제",
+        "상가 대출 규제",
+        "4억 이상 대출 규제",
+        "2027년 대출 규제 완화",
+        "내년 대출 규제"
+      ],
+      "source_links": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EMXpmbjFTWl9WYjgweUNDYmdaQUE5N0JvMkxuLVZ6dmhxWTZrY1RNekpRMVVxMjlxSTd4aEU4Q0YtWjNzZTJKSDFpWEN1TkFmS1daRTgxYlJjMllCTUhqN3hsLV9fUFd3RU0wNVJJRkJmMm_SAXNBVV95cUxPRDF6Zm4xU1pfVmI4MHlDQ2JnWkFBOTdCbzJMbi1WenZocVk2a2NUTXpKUTFVcTI5cUk3eGhFOENGLVozc2UySkgxaVhDdU5BZktXWkU4MWJSYzJZQk1Iajd4bC1fX1BXd0VNMDVSSUZCZjJv?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbmRfTlFqZGRyN254NTFmX3kzUWVVcFZWUVRPeVVCeFhBeFR1NFFscm82QXFMSk54WWZUcms4S1dRbVBMOWVuT1JPMVZTaGlaaktHdHl3cF9WdXpDdWZaSXJBT3lCcXk3Y1Fn0gFwQVVfeXFMUFctTXdpZV9KQ1hlYjhET0RMWWpxZFh5MXlCWFd0Zy1WNXJBQTkzdFRuQjd1eFpGZkVrVVVWQkRoMURNWXFUQk5JMFpBOFh6MkF6TDJtMllZdnk0TXc2NUtLX2hfZDNlWjNMUVIwdW41dw?oc=5",
+        "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Td3p0ZFJOMVFrdU9POURWOEhva1ktUHp5LUljanNxaVNfYzRzOFFmenV4LUYwZk5DSzJsZDRMaWZuNEplSjh4d1BjeUFTTGRXUGFacnRfNjFMQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DdDJkTDY0YXU1eFRfUUFyN2tXalNzNC1BRkV1LV94SDRkXzVFLXZmT2dEM0NNZHlTelVwbWl6UlZHX3dfLUoxc2lPVTQ4bDNwd29ScmlqQTF2SXFwdWEwa19pOWVBYXh1OW5R0gFvQVVfeXFMTS1IdXdfckdrUmZkaUxSTXptMHFFbTdHZ0dtQ3MyQVV4TjFWeTNTWlBDWmoxLVhtcV9qUlVpdzNoS2pwZk10d00xbkQ0bi1JUlRqX1g2Y0hvZjhtRG5TLW1hdGdjVmlRTmFYUndZSUNz?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE43V3AzRHhiWmM0NU96aDA1eUtXdjJWenFEZUs1TlcwTmswTF9WZVI2c2F4b09uaTVUNWl0cTdwRGpWcE5mNlNwc1l4R1VGVWtPV0pmOE12LTUtd2NZZ2xKTjR2V0dmbnZ6dW00LQ?oc=5"
+      ],
+      "demo": false
+    }
+  ]
+}
